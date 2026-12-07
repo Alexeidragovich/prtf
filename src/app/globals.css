@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark}
+html{scroll-behavior:smooth;background:#0A0A0A}
+body{@apply bg-bg text-ink font-sans antialiased;background-image:linear-gradient(rgba(0,255,136,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,255,136,.04) 1px,transparent 1px);background-size:44px 44px}
+::selection{background:#00FF88;color:#0A0A0A}
+:focus-visible{outline:2px solid #00D4FF;outline-offset:3px}
+.btn{@apply inline-flex items-center gap-2 rounded border px-4 py-2.5 font-mono text-sm transition-colors}
+.btn-primary{@apply border-accent bg-accent text-bg hover:bg-transparent hover:text-accent}
+.btn-ghost{@apply border-white/20 hover:border-cyan hover:text-cyan}
+.h2{@apply font-mono text-2xl font-bold text-white sm:text-3xl}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
